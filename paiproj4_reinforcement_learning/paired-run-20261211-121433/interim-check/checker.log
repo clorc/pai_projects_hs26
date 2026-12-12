@@ -1,0 +1,5 @@
+Local score: 0.619
+Failed episodes: 4.5%
+Average steps to goal in successful episodes: 44.2
+This is above the baseline of 0.600. Your public score appears after you upload the file.
+Dumped check file to /results/results_check.byte

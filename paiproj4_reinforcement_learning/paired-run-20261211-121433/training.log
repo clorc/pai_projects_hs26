@@ -1,0 +1,489 @@
+Saved best local score 0.438696 at stage iteration 25 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  0.3 min  iteration 25  env steps 201306  training score  0.426  evaluation score  0.439  success 0.970
+PPO ratios outside clip interval since last report | k=0: 28.7% | k=1: 27.3% | k=2: 10.2% | k=3: 4.4%
+Saved best local score 0.454619 at stage iteration 50 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  0.7 min  iteration 50  env steps 402323  training score  0.444  evaluation score  0.455  success 0.990
+PPO ratios outside clip interval since last report | k=0: 29.6% | k=1: 28.4% | k=2: 11.1% | k=3: 5.0%
+Saved best local score 0.460565 at stage iteration 75 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  1.0 min  iteration 75  env steps 603261  training score  0.449  evaluation score  0.461  success 0.965
+PPO ratios outside clip interval since last report | k=0: 29.6% | k=1: 29.1% | k=2: 11.8% | k=3: 5.4%
+Saved best local score 0.481227 at stage iteration 100 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  1.4 min  iteration 100  env steps 803974  training score  0.458  evaluation score  0.481  success 0.985
+PPO ratios outside clip interval since last report | k=0: 29.3% | k=1: 29.3% | k=2: 11.9% | k=3: 5.4%
+Saved best local score 0.483661 at stage iteration 125 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  1.8 min  iteration 125  env steps 1004526  training score  0.468  evaluation score  0.484  success 0.965
+PPO ratios outside clip interval since last report | k=0: 30.0% | k=1: 29.8% | k=2: 12.2% | k=3: 5.6%
+Saved best local score 0.500201 at stage iteration 150 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  2.2 min  iteration 150  env steps 1204926  training score  0.479  evaluation score  0.500  success 0.980
+PPO ratios outside clip interval since last report | k=0: 29.9% | k=1: 29.5% | k=2: 11.6% | k=3: 5.3%
+  2.6 min  iteration 175  env steps 1405264  training score  0.483  evaluation score  0.496  success 0.960
+PPO ratios outside clip interval since last report | k=0: 30.8% | k=1: 31.0% | k=2: 13.2% | k=3: 6.1%
+  2.9 min  iteration 200  env steps 1605514  training score  0.486  evaluation score  0.496  success 0.950
+PPO ratios outside clip interval since last report | k=0: 29.1% | k=1: 29.5% | k=2: 12.3% | k=3: 5.8%
+Saved best local score 0.508788 at stage iteration 225 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  3.3 min  iteration 225  env steps 1805612  training score  0.485  evaluation score  0.509  success 0.970
+PPO ratios outside clip interval since last report | k=0: 27.7% | k=1: 28.7% | k=2: 12.2% | k=3: 5.5%
+  3.7 min  iteration 250  env steps 2005768  training score  0.489  evaluation score  0.508  success 0.970
+PPO ratios outside clip interval since last report | k=0: 27.2% | k=1: 28.8% | k=2: 12.0% | k=3: 5.7%
+Saved best local score 0.518215 at stage iteration 275 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  4.0 min  iteration 275  env steps 2205693  training score  0.495  evaluation score  0.518  success 0.975
+PPO ratios outside clip interval since last report | k=0: 26.1% | k=1: 28.4% | k=2: 11.9% | k=3: 5.7%
+Saved best local score 0.525965 at stage iteration 300 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  4.4 min  iteration 300  env steps 2405794  training score  0.501  evaluation score  0.526  success 0.980
+PPO ratios outside clip interval since last report | k=0: 25.6% | k=1: 28.3% | k=2: 12.4% | k=3: 6.0%
+Saved best local score 0.527575 at stage iteration 325 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  4.8 min  iteration 325  env steps 2605719  training score  0.504  evaluation score  0.528  success 0.980
+PPO ratios outside clip interval since last report | k=0: 25.8% | k=1: 27.5% | k=2: 12.2% | k=3: 6.0%
+Saved best local score 0.530548 at stage iteration 350 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  5.1 min  iteration 350  env steps 2805469  training score  0.507  evaluation score  0.531  success 0.970
+PPO ratios outside clip interval since last report | k=0: 25.0% | k=1: 27.5% | k=2: 12.0% | k=3: 6.2%
+  5.5 min  iteration 375  env steps 3005384  training score  0.511  evaluation score  0.527  success 0.955
+PPO ratios outside clip interval since last report | k=0: 25.2% | k=1: 28.0% | k=2: 13.0% | k=3: 7.0%
+  5.9 min  iteration 400  env steps 3205179  training score  0.518  evaluation score  0.527  success 0.945
+PPO ratios outside clip interval since last report | k=0: 24.4% | k=1: 26.8% | k=2: 12.0% | k=3: 6.2%
+  6.4 min  iteration 425  env steps 3404767  training score  0.519  evaluation score  0.517  success 0.915
+PPO ratios outside clip interval since last report | k=0: 24.7% | k=1: 27.9% | k=2: 12.7% | k=3: 6.5%
+Saved best local score 0.545126 at stage iteration 450 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  6.8 min  iteration 450  env steps 3604414  training score  0.522  evaluation score  0.545  success 0.960
+PPO ratios outside clip interval since last report | k=0: 23.4% | k=1: 26.9% | k=2: 11.7% | k=3: 6.0%
+Saved best local score 0.547591 at stage iteration 475 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  7.6 min  iteration 475  env steps 3803957  training score  0.537  evaluation score  0.548  success 0.960
+PPO ratios outside clip interval since last report | k=0: 23.9% | k=1: 27.6% | k=2: 12.3% | k=3: 6.6%
+Saved best local score 0.561408 at stage iteration 500 to /results/policy-run-97gyjuzn/best_policy.safetensors
+  8.5 min  iteration 500  env steps 4003420  training score  0.535  evaluation score  0.561  success 0.975
+PPO ratios outside clip interval since last report | k=0: 23.3% | k=1: 26.7% | k=2: 11.9% | k=3: 6.1%
+refinement lr=0.0002 seed=1 iterations=2400
+Saved best local score 0.538159 at stage iteration 25 to /results/policy-run-2rup5t5q/best_policy.safetensors
+  1.1 min  iteration 25  env steps 199514  training score  0.501  evaluation score  0.538  success 0.915
+PPO ratios outside clip interval since last report | k=0: 17.1% | k=1: 18.0% | k=2: 17.6% | k=3: 10.9%
+  2.3 min  iteration 50  env steps 398802  training score  0.503  evaluation score  0.532  success 0.895
+PPO ratios outside clip interval since last report | k=0: 16.8% | k=1: 18.0% | k=2: 17.4% | k=3: 10.3%
+Saved best local score 0.542290 at stage iteration 75 to /results/policy-run-2rup5t5q/best_policy.safetensors
+  3.1 min  iteration 75  env steps 597970  training score  0.509  evaluation score  0.542  success 0.900
+PPO ratios outside clip interval since last report | k=0: 19.8% | k=1: 20.6% | k=2: 19.4% | k=3: 11.4%
+  3.6 min  iteration 100  env steps 797066  training score  0.508  evaluation score  0.502  success 0.830
+PPO ratios outside clip interval since last report | k=0: 17.9% | k=1: 19.1% | k=2: 18.2% | k=3: 10.9%
+  3.9 min  iteration 125  env steps 996073  training score  0.511  evaluation score  0.538  success 0.900
+PPO ratios outside clip interval since last report | k=0: 17.9% | k=1: 19.6% | k=2: 18.7% | k=3: 11.0%
+Saved best local score 0.574727 at stage iteration 150 to /results/policy-run-2rup5t5q/best_policy.safetensors
+  4.3 min  iteration 150  env steps 1195069  training score  0.541  evaluation score  0.575  success 0.945
+PPO ratios outside clip interval since last report | k=0: 19.6% | k=1: 21.0% | k=2: 19.9% | k=3: 12.2%
+  4.6 min  iteration 175  env steps 1394161  training score  0.540  evaluation score  0.566  success 0.925
+PPO ratios outside clip interval since last report | k=0: 19.6% | k=1: 21.5% | k=2: 20.1% | k=3: 12.6%
+Saved best local score 0.590382 at stage iteration 200 to /results/policy-run-2rup5t5q/best_policy.safetensors
+  5.0 min  iteration 200  env steps 1593081  training score  0.556  evaluation score  0.590  success 0.965
+PPO ratios outside clip interval since last report | k=0: 18.1% | k=1: 20.8% | k=2: 20.3% | k=3: 12.5%
+  5.3 min  iteration 225  env steps 1792090  training score  0.555  evaluation score  0.569  success 0.920
+PPO ratios outside clip interval since last report | k=0: 19.2% | k=1: 20.5% | k=2: 19.6% | k=3: 12.2%
+  5.7 min  iteration 250  env steps 1990939  training score  0.554  evaluation score  0.563  success 0.910
+PPO ratios outside clip interval since last report | k=0: 18.8% | k=1: 19.7% | k=2: 18.5% | k=3: 11.2%
+  6.0 min  iteration 275  env steps 2189856  training score  0.545  evaluation score  0.562  success 0.905
+PPO ratios outside clip interval since last report | k=0: 17.8% | k=1: 18.8% | k=2: 17.8% | k=3: 11.0%
+  9.4 min  iteration 300  env steps 2388600  training score  0.558  evaluation score  0.585  success 0.935
+PPO ratios outside clip interval since last report | k=0: 19.5% | k=1: 20.4% | k=2: 19.0% | k=3: 11.4%
+ 10.0 min  iteration 325  env steps 2587238  training score  0.565  evaluation score  0.549  success 0.865
+PPO ratios outside clip interval since last report | k=0: 20.0% | k=1: 21.2% | k=2: 19.7% | k=3: 12.5%
+ 10.6 min  iteration 350  env steps 2785692  training score  0.564  evaluation score  0.557  success 0.890
+PPO ratios outside clip interval since last report | k=0: 19.9% | k=1: 20.4% | k=2: 19.4% | k=3: 12.3%
+ 11.0 min  iteration 375  env steps 2984361  training score  0.567  evaluation score  0.568  success 0.915
+PPO ratios outside clip interval since last report | k=0: 20.9% | k=1: 21.6% | k=2: 19.7% | k=3: 12.0%
+ 11.4 min  iteration 400  env steps 3182876  training score  0.569  evaluation score  0.571  success 0.905
+PPO ratios outside clip interval since last report | k=0: 21.0% | k=1: 20.9% | k=2: 18.5% | k=3: 11.4%
+ 11.8 min  iteration 425  env steps 3381421  training score  0.565  evaluation score  0.563  success 0.895
+PPO ratios outside clip interval since last report | k=0: 20.9% | k=1: 20.8% | k=2: 18.0% | k=3: 10.9%
+Saved best local score 0.590997 at stage iteration 450 to /results/policy-run-2rup5t5q/best_policy.safetensors
+ 12.1 min  iteration 450  env steps 3580011  training score  0.566  evaluation score  0.591  success 0.940
+PPO ratios outside clip interval since last report | k=0: 19.3% | k=1: 21.7% | k=2: 19.0% | k=3: 11.4%
+ 12.5 min  iteration 475  env steps 3778545  training score  0.585  evaluation score  0.577  success 0.915
+PPO ratios outside clip interval since last report | k=0: 18.9% | k=1: 21.9% | k=2: 19.9% | k=3: 11.8%
+ 12.8 min  iteration 500  env steps 3977050  training score  0.585  evaluation score  0.588  success 0.935
+PPO ratios outside clip interval since last report | k=0: 19.1% | k=1: 22.4% | k=2: 20.4% | k=3: 11.9%
+ 13.3 min  iteration 525  env steps 4175746  training score  0.577  evaluation score  0.569  success 0.900
+PPO ratios outside clip interval since last report | k=0: 19.5% | k=1: 23.4% | k=2: 21.8% | k=3: 13.2%
+Saved best local score 0.597111 at stage iteration 550 to /results/policy-run-2rup5t5q/best_policy.safetensors
+ 13.6 min  iteration 550  env steps 4374566  training score  0.570  evaluation score  0.597  success 0.945
+PPO ratios outside clip interval since last report | k=0: 18.7% | k=1: 23.4% | k=2: 22.7% | k=3: 13.7%
+ 13.9 min  iteration 575  env steps 4573046  training score  0.584  evaluation score  0.596  success 0.940
+PPO ratios outside clip interval since last report | k=0: 18.8% | k=1: 23.0% | k=2: 22.7% | k=3: 14.3%
+ 14.3 min  iteration 600  env steps 4771560  training score  0.587  evaluation score  0.590  success 0.930
+PPO ratios outside clip interval since last report | k=0: 19.6% | k=1: 23.2% | k=2: 22.9% | k=3: 14.2%
+ 14.7 min  iteration 625  env steps 4969960  training score  0.582  evaluation score  0.586  success 0.925
+PPO ratios outside clip interval since last report | k=0: 18.8% | k=1: 23.9% | k=2: 23.1% | k=3: 14.6%
+ 15.0 min  iteration 650  env steps 5168407  training score  0.583  evaluation score  0.577  success 0.910
+PPO ratios outside clip interval since last report | k=0: 18.0% | k=1: 22.9% | k=2: 22.0% | k=3: 13.8%
+ 15.4 min  iteration 675  env steps 5366895  training score  0.572  evaluation score  0.577  success 0.915
+PPO ratios outside clip interval since last report | k=0: 18.5% | k=1: 23.2% | k=2: 22.9% | k=3: 14.3%
+ 15.7 min  iteration 700  env steps 5565509  training score  0.574  evaluation score  0.588  success 0.930
+PPO ratios outside clip interval since last report | k=0: 18.1% | k=1: 22.1% | k=2: 22.2% | k=3: 14.3%
+ 16.1 min  iteration 725  env steps 5763961  training score  0.582  evaluation score  0.585  success 0.925
+PPO ratios outside clip interval since last report | k=0: 18.4% | k=1: 22.1% | k=2: 22.0% | k=3: 14.0%
+ 16.4 min  iteration 750  env steps 5962600  training score  0.583  evaluation score  0.584  success 0.925
+PPO ratios outside clip interval since last report | k=0: 18.7% | k=1: 21.9% | k=2: 22.0% | k=3: 14.0%
+Saved best local score 0.599994 at stage iteration 775 to /results/policy-run-2rup5t5q/best_policy.safetensors
+ 16.8 min  iteration 775  env steps 6161260  training score  0.596  evaluation score  0.600  success 0.950
+PPO ratios outside clip interval since last report | k=0: 19.0% | k=1: 22.5% | k=2: 22.0% | k=3: 14.2%
+ 17.1 min  iteration 800  env steps 6359821  training score  0.590  evaluation score  0.586  success 0.925
+PPO ratios outside clip interval since last report | k=0: 18.7% | k=1: 22.1% | k=2: 21.0% | k=3: 13.3%
+ 17.5 min  iteration 825  env steps 6558330  training score  0.582  evaluation score  0.584  success 0.915
+PPO ratios outside clip interval since last report | k=0: 18.7% | k=1: 22.3% | k=2: 21.0% | k=3: 13.3%
+ 17.8 min  iteration 850  env steps 6756822  training score  0.580  evaluation score  0.595  success 0.930
+PPO ratios outside clip interval since last report | k=0: 18.7% | k=1: 22.1% | k=2: 21.2% | k=3: 13.3%
+ 18.2 min  iteration 875  env steps 6955195  training score  0.581  evaluation score  0.589  success 0.920
+PPO ratios outside clip interval since last report | k=0: 18.2% | k=1: 22.9% | k=2: 22.5% | k=3: 14.7%
+Saved best local score 0.603338 at stage iteration 900 to /results/policy-run-2rup5t5q/best_policy.safetensors
+ 18.5 min  iteration 900  env steps 7153614  training score  0.588  evaluation score  0.603  success 0.945
+PPO ratios outside clip interval since last report | k=0: 18.4% | k=1: 23.4% | k=2: 22.3% | k=3: 14.2%
+Saved best local score 0.609302 at stage iteration 925 to /results/policy-run-2rup5t5q/best_policy.safetensors
+ 18.9 min  iteration 925  env steps 7352109  training score  0.588  evaluation score  0.609  success 0.950
+PPO ratios outside clip interval since last report | k=0: 18.0% | k=1: 23.3% | k=2: 22.2% | k=3: 14.3%
+ 19.3 min  iteration 950  env steps 7550554  training score  0.591  evaluation score  0.606  success 0.945
+PPO ratios outside clip interval since last report | k=0: 18.5% | k=1: 22.2% | k=2: 20.3% | k=3: 12.8%
+ 19.6 min  iteration 975  env steps 7748919  training score  0.597  evaluation score  0.593  success 0.925
+PPO ratios outside clip interval since last report | k=0: 18.8% | k=1: 22.4% | k=2: 21.0% | k=3: 13.3%
+ 20.0 min  iteration 1000  env steps 7947296  training score  0.584  evaluation score  0.598  success 0.940
+PPO ratios outside clip interval since last report | k=0: 18.8% | k=1: 22.1% | k=2: 21.5% | k=3: 13.6%
+Saved best local score 0.610172 at stage iteration 1025 to /results/policy-run-2rup5t5q/best_policy.safetensors
+ 20.3 min  iteration 1025  env steps 8145726  training score  0.596  evaluation score  0.610  success 0.955
+PPO ratios outside clip interval since last report | k=0: 18.3% | k=1: 21.8% | k=2: 20.5% | k=3: 12.9%
+Saved best local score 0.615900 at stage iteration 1050 to /results/policy-run-2rup5t5q/best_policy.safetensors
+ 20.6 min  iteration 1050  env steps 8344089  training score  0.595  evaluation score  0.616  success 0.965
+PPO ratios outside clip interval since last report | k=0: 18.1% | k=1: 21.5% | k=2: 20.7% | k=3: 13.5%
+ 21.0 min  iteration 1075  env steps 8542616  training score  0.591  evaluation score  0.613  success 0.965
+PPO ratios outside clip interval since last report | k=0: 17.9% | k=1: 21.9% | k=2: 20.6% | k=3: 13.3%
+ 21.3 min  iteration 1100  env steps 8741142  training score  0.595  evaluation score  0.615  success 0.965
+PPO ratios outside clip interval since last report | k=0: 18.2% | k=1: 20.7% | k=2: 19.2% | k=3: 12.2%
+ 21.7 min  iteration 1125  env steps 8939706  training score  0.596  evaluation score  0.597  success 0.935
+PPO ratios outside clip interval since last report | k=0: 18.7% | k=1: 21.2% | k=2: 19.5% | k=3: 12.2%
+ 22.0 min  iteration 1150  env steps 9138156  training score  0.602  evaluation score  0.614  success 0.960
+PPO ratios outside clip interval since last report | k=0: 18.6% | k=1: 21.0% | k=2: 19.4% | k=3: 12.0%
+Saved best local score 0.620536 at stage iteration 1175 to /results/policy-run-2rup5t5q/best_policy.safetensors
+ 22.4 min  iteration 1175  env steps 9336781  training score  0.594  evaluation score  0.621  success 0.970
+PPO ratios outside clip interval since last report | k=0: 18.2% | k=1: 20.6% | k=2: 19.4% | k=3: 12.6%
+Saved best local score 0.622786 at stage iteration 1200 to /results/policy-run-2rup5t5q/best_policy.safetensors
+ 22.7 min  iteration 1200  env steps 9535385  training score  0.605  evaluation score  0.623  success 0.975
+PPO ratios outside clip interval since last report | k=0: 18.6% | k=1: 21.7% | k=2: 20.1% | k=3: 13.1%
+ 23.1 min  iteration 1225  env steps 9734117  training score  0.605  evaluation score  0.613  success 0.955
+PPO ratios outside clip interval since last report | k=0: 19.4% | k=1: 21.7% | k=2: 20.1% | k=3: 13.2%
+ 23.4 min  iteration 1250  env steps 9932719  training score  0.603  evaluation score  0.585  success 0.915
+PPO ratios outside clip interval since last report | k=0: 19.8% | k=1: 21.8% | k=2: 20.7% | k=3: 13.1%
+ 23.8 min  iteration 1275  env steps 10131269  training score  0.602  evaluation score  0.604  success 0.950
+PPO ratios outside clip interval since last report | k=0: 20.4% | k=1: 22.6% | k=2: 20.5% | k=3: 12.8%
+ 24.3 min  iteration 1300  env steps 10329864  training score  0.601  evaluation score  0.587  success 0.915
+PPO ratios outside clip interval since last report | k=0: 19.8% | k=1: 22.0% | k=2: 19.7% | k=3: 12.1%
+ 24.7 min  iteration 1325  env steps 10528282  training score  0.597  evaluation score  0.600  success 0.930
+PPO ratios outside clip interval since last report | k=0: 20.0% | k=1: 23.1% | k=2: 20.7% | k=3: 12.5%
+ 25.2 min  iteration 1350  env steps 10726745  training score  0.594  evaluation score  0.605  success 0.940
+PPO ratios outside clip interval since last report | k=0: 18.9% | k=1: 23.3% | k=2: 20.8% | k=3: 12.7%
+ 25.6 min  iteration 1375  env steps 10925094  training score  0.601  evaluation score  0.604  success 0.940
+PPO ratios outside clip interval since last report | k=0: 18.3% | k=1: 24.5% | k=2: 22.1% | k=3: 13.5%
+ 26.1 min  iteration 1400  env steps 11123384  training score  0.597  evaluation score  0.596  success 0.930
+PPO ratios outside clip interval since last report | k=0: 19.4% | k=1: 24.1% | k=2: 21.6% | k=3: 12.9%
+ 26.6 min  iteration 1425  env steps 11321781  training score  0.599  evaluation score  0.594  success 0.925
+PPO ratios outside clip interval since last report | k=0: 19.0% | k=1: 23.6% | k=2: 22.0% | k=3: 13.1%
+ 27.0 min  iteration 1450  env steps 11520385  training score  0.595  evaluation score  0.592  success 0.925
+PPO ratios outside clip interval since last report | k=0: 20.2% | k=1: 23.7% | k=2: 21.6% | k=3: 12.6%
+ 27.3 min  iteration 1475  env steps 11718878  training score  0.586  evaluation score  0.594  success 0.920
+PPO ratios outside clip interval since last report | k=0: 19.9% | k=1: 23.8% | k=2: 21.9% | k=3: 13.4%
+ 27.7 min  iteration 1500  env steps 11917445  training score  0.593  evaluation score  0.611  success 0.955
+PPO ratios outside clip interval since last report | k=0: 19.4% | k=1: 23.2% | k=2: 21.9% | k=3: 13.1%
+ 28.0 min  iteration 1525  env steps 12115948  training score  0.601  evaluation score  0.613  success 0.960
+PPO ratios outside clip interval since last report | k=0: 19.2% | k=1: 23.8% | k=2: 22.5% | k=3: 13.5%
+ 28.4 min  iteration 1550  env steps 12314434  training score  0.600  evaluation score  0.602  success 0.940
+PPO ratios outside clip interval since last report | k=0: 19.9% | k=1: 23.3% | k=2: 21.7% | k=3: 13.1%
+ 28.7 min  iteration 1575  env steps 12512983  training score  0.601  evaluation score  0.608  success 0.945
+PPO ratios outside clip interval since last report | k=0: 20.1% | k=1: 23.8% | k=2: 22.8% | k=3: 13.7%
+ 29.1 min  iteration 1600  env steps 12711456  training score  0.600  evaluation score  0.610  success 0.950
+PPO ratios outside clip interval since last report | k=0: 20.3% | k=1: 23.6% | k=2: 23.0% | k=3: 13.7%
+ 29.4 min  iteration 1625  env steps 12910123  training score  0.599  evaluation score  0.598  success 0.935
+PPO ratios outside clip interval since last report | k=0: 19.3% | k=1: 23.7% | k=2: 22.3% | k=3: 13.3%
+ 29.7 min  iteration 1650  env steps 13108745  training score  0.600  evaluation score  0.620  success 0.970
+PPO ratios outside clip interval since last report | k=0: 19.4% | k=1: 23.9% | k=2: 22.8% | k=3: 13.6%
+ 30.1 min  iteration 1675  env steps 13307359  training score  0.596  evaluation score  0.613  success 0.955
+PPO ratios outside clip interval since last report | k=0: 18.7% | k=1: 23.9% | k=2: 22.7% | k=3: 13.5%
+ 30.4 min  iteration 1700  env steps 13506119  training score  0.606  evaluation score  0.601  success 0.935
+PPO ratios outside clip interval since last report | k=0: 19.6% | k=1: 24.3% | k=2: 22.6% | k=3: 13.7%
+ 30.8 min  iteration 1725  env steps 13704727  training score  0.608  evaluation score  0.593  success 0.920
+PPO ratios outside clip interval since last report | k=0: 19.5% | k=1: 24.9% | k=2: 23.9% | k=3: 14.2%
+ 31.1 min  iteration 1750  env steps 13903379  training score  0.603  evaluation score  0.619  success 0.960
+PPO ratios outside clip interval since last report | k=0: 19.3% | k=1: 24.1% | k=2: 24.0% | k=3: 14.8%
+ 31.4 min  iteration 1775  env steps 14101751  training score  0.606  evaluation score  0.604  success 0.935
+PPO ratios outside clip interval since last report | k=0: 19.3% | k=1: 23.8% | k=2: 23.9% | k=3: 14.8%
+ 31.8 min  iteration 1800  env steps 14300099  training score  0.608  evaluation score  0.601  success 0.930
+PPO ratios outside clip interval since last report | k=0: 19.7% | k=1: 24.6% | k=2: 24.3% | k=3: 15.1%
+ 32.1 min  iteration 1825  env steps 14498540  training score  0.609  evaluation score  0.614  success 0.955
+PPO ratios outside clip interval since last report | k=0: 19.6% | k=1: 24.1% | k=2: 24.3% | k=3: 14.7%
+ 32.4 min  iteration 1850  env steps 14697105  training score  0.612  evaluation score  0.607  success 0.935
+PPO ratios outside clip interval since last report | k=0: 19.6% | k=1: 23.9% | k=2: 23.7% | k=3: 14.6%
+ 32.8 min  iteration 1875  env steps 14895474  training score  0.604  evaluation score  0.609  success 0.940
+PPO ratios outside clip interval since last report | k=0: 19.3% | k=1: 23.1% | k=2: 23.7% | k=3: 14.2%
+ 33.1 min  iteration 1900  env steps 15093722  training score  0.597  evaluation score  0.606  success 0.940
+PPO ratios outside clip interval since last report | k=0: 19.6% | k=1: 23.7% | k=2: 23.8% | k=3: 13.9%
+ 33.5 min  iteration 1925  env steps 15292008  training score  0.604  evaluation score  0.614  success 0.950
+PPO ratios outside clip interval since last report | k=0: 19.7% | k=1: 24.0% | k=2: 24.7% | k=3: 14.8%
+ 33.8 min  iteration 1950  env steps 15490480  training score  0.603  evaluation score  0.612  success 0.945
+PPO ratios outside clip interval since last report | k=0: 18.2% | k=1: 24.4% | k=2: 25.1% | k=3: 14.8%
+ 34.2 min  iteration 1975  env steps 15688591  training score  0.584  evaluation score  0.590  success 0.910
+PPO ratios outside clip interval since last report | k=0: 17.9% | k=1: 23.3% | k=2: 23.7% | k=3: 13.6%
+ 34.5 min  iteration 2000  env steps 15886875  training score  0.593  evaluation score  0.585  success 0.905
+PPO ratios outside clip interval since last report | k=0: 18.3% | k=1: 23.8% | k=2: 23.7% | k=3: 14.2%
+ 34.8 min  iteration 2025  env steps 16085259  training score  0.596  evaluation score  0.607  success 0.940
+PPO ratios outside clip interval since last report | k=0: 19.3% | k=1: 24.1% | k=2: 23.6% | k=3: 13.5%
+ 35.2 min  iteration 2050  env steps 16283757  training score  0.605  evaluation score  0.605  success 0.935
+PPO ratios outside clip interval since last report | k=0: 20.0% | k=1: 25.3% | k=2: 24.5% | k=3: 14.5%
+ 35.5 min  iteration 2075  env steps 16482233  training score  0.606  evaluation score  0.601  success 0.930
+PPO ratios outside clip interval since last report | k=0: 20.6% | k=1: 26.0% | k=2: 25.3% | k=3: 14.2%
+ 35.8 min  iteration 2100  env steps 16680694  training score  0.612  evaluation score  0.620  success 0.960
+PPO ratios outside clip interval since last report | k=0: 19.1% | k=1: 25.9% | k=2: 25.0% | k=3: 13.8%
+ 36.2 min  iteration 2125  env steps 16879244  training score  0.605  evaluation score  0.611  success 0.945
+PPO ratios outside clip interval since last report | k=0: 19.9% | k=1: 26.3% | k=2: 25.2% | k=3: 14.6%
+ 36.5 min  iteration 2150  env steps 17077692  training score  0.603  evaluation score  0.613  success 0.950
+PPO ratios outside clip interval since last report | k=0: 19.8% | k=1: 26.6% | k=2: 24.9% | k=3: 14.1%
+ 36.9 min  iteration 2175  env steps 17276390  training score  0.609  evaluation score  0.617  success 0.955
+PPO ratios outside clip interval since last report | k=0: 20.2% | k=1: 26.4% | k=2: 25.8% | k=3: 14.8%
+ 37.2 min  iteration 2200  env steps 17474926  training score  0.608  evaluation score  0.615  success 0.950
+PPO ratios outside clip interval since last report | k=0: 19.5% | k=1: 26.4% | k=2: 25.4% | k=3: 14.7%
+ 37.6 min  iteration 2225  env steps 17673439  training score  0.602  evaluation score  0.615  success 0.950
+PPO ratios outside clip interval since last report | k=0: 19.1% | k=1: 26.5% | k=2: 25.6% | k=3: 15.0%
+ 37.9 min  iteration 2250  env steps 17871773  training score  0.606  evaluation score  0.614  success 0.950
+PPO ratios outside clip interval since last report | k=0: 20.4% | k=1: 27.1% | k=2: 26.1% | k=3: 15.9%
+ 38.2 min  iteration 2275  env steps 18070193  training score  0.607  evaluation score  0.607  success 0.935
+PPO ratios outside clip interval since last report | k=0: 19.7% | k=1: 25.6% | k=2: 25.8% | k=3: 15.4%
+ 38.6 min  iteration 2300  env steps 18268552  training score  0.605  evaluation score  0.619  success 0.955
+PPO ratios outside clip interval since last report | k=0: 18.7% | k=1: 25.1% | k=2: 26.0% | k=3: 15.5%
+ 38.9 min  iteration 2325  env steps 18466981  training score  0.596  evaluation score  0.601  success 0.925
+PPO ratios outside clip interval since last report | k=0: 19.3% | k=1: 24.4% | k=2: 25.3% | k=3: 15.0%
+ 39.2 min  iteration 2350  env steps 18665507  training score  0.599  evaluation score  0.610  success 0.945
+PPO ratios outside clip interval since last report | k=0: 19.6% | k=1: 24.6% | k=2: 24.8% | k=3: 14.6%
+ 39.6 min  iteration 2375  env steps 18863888  training score  0.604  evaluation score  0.611  success 0.945
+PPO ratios outside clip interval since last report | k=0: 19.9% | k=1: 25.5% | k=2: 25.5% | k=3: 15.2%
+Saved best local score 0.626814 at stage iteration 2400 to /results/policy-run-2rup5t5q/best_policy.safetensors
+ 40.0 min  iteration 2400  env steps 19062383  training score  0.609  evaluation score  0.627  success 0.970
+PPO ratios outside clip interval since last report | k=0: 20.1% | k=1: 25.5% | k=2: 24.8% | k=3: 14.6%
+refinement lr=0.0002 monitor-best seed=21001 score=0.62078 failure=4.30% successful steps=44.13
+refinement lr=0.0002 monitor-best seed=21002 score=0.62082 failure=4.40% successful steps=44.01
+refinement lr=0.0002 monitor-best seed=21003 score=0.61730 failure=4.75% successful steps=44.22
+refinement lr=0.0002 monitor-best pooled score=0.61963 failure=4.48% successful steps=44.12
+refinement lr=0.0002 final seed=21001 score=0.62078 failure=4.30% successful steps=44.13
+refinement lr=0.0002 final seed=21002 score=0.62082 failure=4.40% successful steps=44.01
+refinement lr=0.0002 final seed=21003 score=0.61730 failure=4.75% successful steps=44.22
+refinement lr=0.0002 final pooled score=0.61963 failure=4.48% successful steps=44.12
+refinement lr=0.0002 monitor-best minus final score=+0.00000
+refinement lr=0.0001 seed=1 iterations=2400
+Saved best local score 0.559118 at stage iteration 25 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  0.4 min  iteration 25  env steps 199622  training score  0.510  evaluation score  0.559  success 0.960
+PPO ratios outside clip interval since last report | k=0: 9.5% | k=1: 11.0% | k=2: 10.9% | k=3: 5.7%
+  0.8 min  iteration 50  env steps 398960  training score  0.523  evaluation score  0.548  success 0.925
+PPO ratios outside clip interval since last report | k=0: 9.6% | k=1: 11.7% | k=2: 11.6% | k=3: 6.3%
+  1.1 min  iteration 75  env steps 598096  training score  0.527  evaluation score  0.550  success 0.925
+PPO ratios outside clip interval since last report | k=0: 10.3% | k=1: 12.1% | k=2: 12.0% | k=3: 6.4%
+  1.5 min  iteration 100  env steps 797200  training score  0.526  evaluation score  0.544  success 0.900
+PPO ratios outside clip interval since last report | k=0: 10.9% | k=1: 12.5% | k=2: 12.0% | k=3: 6.3%
+  1.8 min  iteration 125  env steps 995985  training score  0.528  evaluation score  0.540  success 0.880
+PPO ratios outside clip interval since last report | k=0: 11.6% | k=1: 13.2% | k=2: 12.4% | k=3: 6.4%
+Saved best local score 0.572931 at stage iteration 150 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  2.1 min  iteration 150  env steps 1194964  training score  0.544  evaluation score  0.573  success 0.935
+PPO ratios outside clip interval since last report | k=0: 11.1% | k=1: 12.8% | k=2: 12.1% | k=3: 6.3%
+Saved best local score 0.573060 at stage iteration 175 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  2.5 min  iteration 175  env steps 1393984  training score  0.545  evaluation score  0.573  success 0.935
+PPO ratios outside clip interval since last report | k=0: 10.8% | k=1: 13.3% | k=2: 12.5% | k=3: 6.7%
+  2.8 min  iteration 200  env steps 1592982  training score  0.549  evaluation score  0.566  success 0.920
+PPO ratios outside clip interval since last report | k=0: 11.1% | k=1: 13.5% | k=2: 12.5% | k=3: 6.3%
+Saved best local score 0.576259 at stage iteration 225 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  3.2 min  iteration 225  env steps 1791788  training score  0.549  evaluation score  0.576  success 0.930
+PPO ratios outside clip interval since last report | k=0: 11.1% | k=1: 14.1% | k=2: 12.9% | k=3: 6.8%
+Saved best local score 0.596850 at stage iteration 250 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  3.5 min  iteration 250  env steps 1990625  training score  0.565  evaluation score  0.597  success 0.960
+PPO ratios outside clip interval since last report | k=0: 11.2% | k=1: 14.2% | k=2: 13.4% | k=3: 7.1%
+Saved best local score 0.599749 at stage iteration 275 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  3.9 min  iteration 275  env steps 2189246  training score  0.572  evaluation score  0.600  success 0.960
+PPO ratios outside clip interval since last report | k=0: 11.3% | k=1: 14.4% | k=2: 13.6% | k=3: 7.2%
+Saved best local score 0.600325 at stage iteration 300 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  4.2 min  iteration 300  env steps 2387827  training score  0.569  evaluation score  0.600  success 0.955
+PPO ratios outside clip interval since last report | k=0: 11.4% | k=1: 14.8% | k=2: 13.9% | k=3: 7.2%
+  4.6 min  iteration 325  env steps 2586432  training score  0.572  evaluation score  0.584  success 0.925
+PPO ratios outside clip interval since last report | k=0: 11.0% | k=1: 14.7% | k=2: 14.1% | k=3: 7.5%
+  4.9 min  iteration 350  env steps 2784862  training score  0.576  evaluation score  0.588  success 0.925
+PPO ratios outside clip interval since last report | k=0: 10.9% | k=1: 14.9% | k=2: 13.9% | k=3: 7.4%
+Saved best local score 0.603440 at stage iteration 375 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  5.2 min  iteration 375  env steps 2983565  training score  0.573  evaluation score  0.603  success 0.955
+PPO ratios outside clip interval since last report | k=0: 10.4% | k=1: 14.1% | k=2: 13.5% | k=3: 7.2%
+Saved best local score 0.606488 at stage iteration 400 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  5.6 min  iteration 400  env steps 3182091  training score  0.582  evaluation score  0.606  success 0.960
+PPO ratios outside clip interval since last report | k=0: 11.1% | k=1: 14.7% | k=2: 13.9% | k=3: 7.5%
+  5.9 min  iteration 425  env steps 3380667  training score  0.586  evaluation score  0.584  success 0.920
+PPO ratios outside clip interval since last report | k=0: 10.6% | k=1: 14.7% | k=2: 13.9% | k=3: 7.6%
+  6.2 min  iteration 450  env steps 3578987  training score  0.580  evaluation score  0.586  success 0.920
+PPO ratios outside clip interval since last report | k=0: 10.6% | k=1: 15.0% | k=2: 14.3% | k=3: 8.2%
+  6.6 min  iteration 475  env steps 3777516  training score  0.581  evaluation score  0.581  success 0.910
+PPO ratios outside clip interval since last report | k=0: 10.3% | k=1: 14.4% | k=2: 14.0% | k=3: 8.0%
+  6.9 min  iteration 500  env steps 3975972  training score  0.588  evaluation score  0.591  success 0.930
+PPO ratios outside clip interval since last report | k=0: 10.7% | k=1: 14.4% | k=2: 14.0% | k=3: 7.9%
+  7.2 min  iteration 525  env steps 4174379  training score  0.590  evaluation score  0.597  success 0.935
+PPO ratios outside clip interval since last report | k=0: 10.6% | k=1: 15.2% | k=2: 14.6% | k=3: 8.3%
+  7.6 min  iteration 550  env steps 4372765  training score  0.587  evaluation score  0.599  success 0.935
+PPO ratios outside clip interval since last report | k=0: 11.1% | k=1: 15.1% | k=2: 14.4% | k=3: 8.3%
+  7.9 min  iteration 575  env steps 4571076  training score  0.587  evaluation score  0.596  success 0.935
+PPO ratios outside clip interval since last report | k=0: 11.2% | k=1: 14.8% | k=2: 14.0% | k=3: 7.8%
+Saved best local score 0.615605 at stage iteration 600 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  8.2 min  iteration 600  env steps 4769495  training score  0.595  evaluation score  0.616  success 0.965
+PPO ratios outside clip interval since last report | k=0: 11.6% | k=1: 15.5% | k=2: 14.1% | k=3: 8.0%
+  8.6 min  iteration 625  env steps 4967958  training score  0.599  evaluation score  0.615  success 0.965
+PPO ratios outside clip interval since last report | k=0: 11.6% | k=1: 15.2% | k=2: 14.4% | k=3: 8.2%
+  8.9 min  iteration 650  env steps 5166414  training score  0.597  evaluation score  0.612  success 0.960
+PPO ratios outside clip interval since last report | k=0: 11.2% | k=1: 15.5% | k=2: 14.9% | k=3: 8.3%
+  9.2 min  iteration 675  env steps 5364911  training score  0.599  evaluation score  0.614  success 0.965
+PPO ratios outside clip interval since last report | k=0: 11.5% | k=1: 16.2% | k=2: 15.9% | k=3: 9.0%
+Saved best local score 0.617604 at stage iteration 700 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  9.6 min  iteration 700  env steps 5563210  training score  0.596  evaluation score  0.618  success 0.970
+PPO ratios outside clip interval since last report | k=0: 11.2% | k=1: 15.5% | k=2: 15.0% | k=3: 8.5%
+Saved best local score 0.621612 at stage iteration 725 to /results/policy-run-91c0eqwx/best_policy.safetensors
+  9.9 min  iteration 725  env steps 5761842  training score  0.593  evaluation score  0.622  success 0.975
+PPO ratios outside clip interval since last report | k=0: 11.2% | k=1: 16.1% | k=2: 15.8% | k=3: 9.0%
+ 10.2 min  iteration 750  env steps 5960330  training score  0.600  evaluation score  0.613  success 0.960
+PPO ratios outside clip interval since last report | k=0: 11.2% | k=1: 15.5% | k=2: 14.9% | k=3: 8.4%
+ 10.6 min  iteration 775  env steps 6158707  training score  0.604  evaluation score  0.607  success 0.945
+PPO ratios outside clip interval since last report | k=0: 10.5% | k=1: 15.4% | k=2: 14.8% | k=3: 8.4%
+ 10.9 min  iteration 800  env steps 6357223  training score  0.595  evaluation score  0.618  success 0.965
+PPO ratios outside clip interval since last report | k=0: 10.7% | k=1: 16.2% | k=2: 15.3% | k=3: 8.8%
+Saved best local score 0.622219 at stage iteration 825 to /results/policy-run-91c0eqwx/best_policy.safetensors
+ 11.3 min  iteration 825  env steps 6555655  training score  0.595  evaluation score  0.622  success 0.970
+PPO ratios outside clip interval since last report | k=0: 10.2% | k=1: 15.3% | k=2: 14.8% | k=3: 8.6%
+ 11.6 min  iteration 850  env steps 6754194  training score  0.595  evaluation score  0.604  success 0.940
+PPO ratios outside clip interval since last report | k=0: 10.3% | k=1: 15.9% | k=2: 15.3% | k=3: 8.9%
+ 11.9 min  iteration 875  env steps 6952640  training score  0.589  evaluation score  0.605  success 0.940
+PPO ratios outside clip interval since last report | k=0: 11.1% | k=1: 15.9% | k=2: 14.9% | k=3: 8.8%
+ 12.3 min  iteration 900  env steps 7151072  training score  0.596  evaluation score  0.597  success 0.930
+PPO ratios outside clip interval since last report | k=0: 10.6% | k=1: 15.8% | k=2: 14.5% | k=3: 8.2%
+ 12.6 min  iteration 925  env steps 7349611  training score  0.596  evaluation score  0.616  success 0.965
+PPO ratios outside clip interval since last report | k=0: 10.7% | k=1: 16.2% | k=2: 15.2% | k=3: 9.0%
+ 12.9 min  iteration 950  env steps 7547960  training score  0.598  evaluation score  0.605  success 0.945
+PPO ratios outside clip interval since last report | k=0: 10.3% | k=1: 16.0% | k=2: 14.5% | k=3: 8.5%
+ 13.3 min  iteration 975  env steps 7746450  training score  0.597  evaluation score  0.617  success 0.965
+PPO ratios outside clip interval since last report | k=0: 10.5% | k=1: 15.7% | k=2: 14.7% | k=3: 8.7%
+ 13.6 min  iteration 1000  env steps 7944748  training score  0.602  evaluation score  0.608  success 0.950
+PPO ratios outside clip interval since last report | k=0: 10.3% | k=1: 15.0% | k=2: 13.8% | k=3: 8.6%
+ 14.0 min  iteration 1025  env steps 8143178  training score  0.604  evaluation score  0.620  success 0.965
+PPO ratios outside clip interval since last report | k=0: 10.4% | k=1: 15.5% | k=2: 14.4% | k=3: 8.7%
+ 14.3 min  iteration 1050  env steps 8341628  training score  0.598  evaluation score  0.605  success 0.940
+PPO ratios outside clip interval since last report | k=0: 10.0% | k=1: 14.6% | k=2: 13.6% | k=3: 8.4%
+ 14.6 min  iteration 1075  env steps 8540130  training score  0.601  evaluation score  0.596  success 0.930
+PPO ratios outside clip interval since last report | k=0: 10.8% | k=1: 15.6% | k=2: 14.5% | k=3: 8.8%
+ 15.0 min  iteration 1100  env steps 8738651  training score  0.594  evaluation score  0.613  success 0.960
+PPO ratios outside clip interval since last report | k=0: 10.6% | k=1: 15.3% | k=2: 14.4% | k=3: 8.7%
+ 15.4 min  iteration 1125  env steps 8937124  training score  0.602  evaluation score  0.606  success 0.945
+PPO ratios outside clip interval since last report | k=0: 11.2% | k=1: 15.2% | k=2: 14.1% | k=3: 8.4%
+ 15.7 min  iteration 1150  env steps 9135582  training score  0.600  evaluation score  0.602  success 0.940
+PPO ratios outside clip interval since last report | k=0: 11.2% | k=1: 15.3% | k=2: 14.6% | k=3: 9.0%
+ 16.1 min  iteration 1175  env steps 9333930  training score  0.599  evaluation score  0.600  success 0.935
+PPO ratios outside clip interval since last report | k=0: 11.3% | k=1: 15.4% | k=2: 14.4% | k=3: 8.8%
+ 16.4 min  iteration 1200  env steps 9532269  training score  0.600  evaluation score  0.606  success 0.945
+PPO ratios outside clip interval since last report | k=0: 11.6% | k=1: 15.9% | k=2: 14.4% | k=3: 8.7%
+ 16.7 min  iteration 1225  env steps 9730555  training score  0.603  evaluation score  0.595  success 0.925
+PPO ratios outside clip interval since last report | k=0: 11.6% | k=1: 16.5% | k=2: 14.9% | k=3: 9.2%
+ 17.1 min  iteration 1250  env steps 9928950  training score  0.602  evaluation score  0.611  success 0.950
+PPO ratios outside clip interval since last report | k=0: 12.1% | k=1: 16.3% | k=2: 14.9% | k=3: 9.0%
+ 17.4 min  iteration 1275  env steps 10127296  training score  0.602  evaluation score  0.622  success 0.970
+PPO ratios outside clip interval since last report | k=0: 11.2% | k=1: 16.5% | k=2: 14.7% | k=3: 9.2%
+Saved best local score 0.624615 at stage iteration 1300 to /results/policy-run-91c0eqwx/best_policy.safetensors
+ 17.8 min  iteration 1300  env steps 10325691  training score  0.608  evaluation score  0.625  success 0.970
+PPO ratios outside clip interval since last report | k=0: 11.5% | k=1: 16.2% | k=2: 14.5% | k=3: 8.9%
+Saved best local score 0.626107 at stage iteration 1325 to /results/policy-run-91c0eqwx/best_policy.safetensors
+ 18.2 min  iteration 1325  env steps 10524153  training score  0.608  evaluation score  0.626  success 0.975
+PPO ratios outside clip interval since last report | k=0: 11.8% | k=1: 16.5% | k=2: 14.8% | k=3: 9.0%
+Saved best local score 0.633948 at stage iteration 1350 to /results/policy-run-91c0eqwx/best_policy.safetensors
+ 18.5 min  iteration 1350  env steps 10722535  training score  0.605  evaluation score  0.634  success 0.985
+PPO ratios outside clip interval since last report | k=0: 11.1% | k=1: 17.3% | k=2: 15.8% | k=3: 9.7%
+ 18.9 min  iteration 1375  env steps 10920924  training score  0.607  evaluation score  0.626  success 0.975
+PPO ratios outside clip interval since last report | k=0: 11.1% | k=1: 15.9% | k=2: 14.8% | k=3: 9.0%
+ 19.2 min  iteration 1400  env steps 11119380  training score  0.608  evaluation score  0.627  success 0.975
+PPO ratios outside clip interval since last report | k=0: 10.9% | k=1: 16.6% | k=2: 15.4% | k=3: 9.6%
+ 19.5 min  iteration 1425  env steps 11317806  training score  0.609  evaluation score  0.613  success 0.955
+PPO ratios outside clip interval since last report | k=0: 12.1% | k=1: 17.3% | k=2: 16.2% | k=3: 10.0%
+ 19.9 min  iteration 1450  env steps 11516091  training score  0.614  evaluation score  0.620  success 0.960
+PPO ratios outside clip interval since last report | k=0: 10.9% | k=1: 15.8% | k=2: 14.9% | k=3: 9.2%
+ 20.2 min  iteration 1475  env steps 11714586  training score  0.606  evaluation score  0.615  success 0.955
+PPO ratios outside clip interval since last report | k=0: 11.5% | k=1: 17.1% | k=2: 15.7% | k=3: 9.7%
+ 20.5 min  iteration 1500  env steps 11912995  training score  0.608  evaluation score  0.616  success 0.960
+PPO ratios outside clip interval since last report | k=0: 11.9% | k=1: 17.3% | k=2: 15.6% | k=3: 9.6%
+ 20.9 min  iteration 1525  env steps 12111485  training score  0.609  evaluation score  0.603  success 0.935
+PPO ratios outside clip interval since last report | k=0: 11.6% | k=1: 16.5% | k=2: 14.7% | k=3: 9.2%
+ 21.2 min  iteration 1550  env steps 12309876  training score  0.612  evaluation score  0.599  success 0.930
+PPO ratios outside clip interval since last report | k=0: 12.0% | k=1: 17.0% | k=2: 15.1% | k=3: 9.0%
+ 21.6 min  iteration 1575  env steps 12508346  training score  0.612  evaluation score  0.614  success 0.955
+PPO ratios outside clip interval since last report | k=0: 12.3% | k=1: 17.3% | k=2: 15.1% | k=3: 9.4%
+ 21.9 min  iteration 1600  env steps 12706850  training score  0.610  evaluation score  0.616  success 0.960
+PPO ratios outside clip interval since last report | k=0: 11.9% | k=1: 16.3% | k=2: 14.3% | k=3: 9.1%
+ 22.2 min  iteration 1625  env steps 12905311  training score  0.611  evaluation score  0.626  success 0.975
+PPO ratios outside clip interval since last report | k=0: 11.7% | k=1: 17.1% | k=2: 15.4% | k=3: 9.5%
+ 22.6 min  iteration 1650  env steps 13103683  training score  0.607  evaluation score  0.615  success 0.955
+PPO ratios outside clip interval since last report | k=0: 11.6% | k=1: 16.0% | k=2: 14.5% | k=3: 9.4%
+ 22.9 min  iteration 1675  env steps 13302134  training score  0.608  evaluation score  0.608  success 0.945
+PPO ratios outside clip interval since last report | k=0: 11.9% | k=1: 17.1% | k=2: 15.2% | k=3: 9.7%
+ 23.2 min  iteration 1700  env steps 13500523  training score  0.609  evaluation score  0.614  success 0.955
+PPO ratios outside clip interval since last report | k=0: 11.2% | k=1: 16.7% | k=2: 15.2% | k=3: 9.8%
+ 23.5 min  iteration 1725  env steps 13698850  training score  0.609  evaluation score  0.608  success 0.945
+PPO ratios outside clip interval since last report | k=0: 11.1% | k=1: 16.3% | k=2: 14.7% | k=3: 9.6%
+ 23.9 min  iteration 1750  env steps 13896984  training score  0.603  evaluation score  0.624  success 0.970
+PPO ratios outside clip interval since last report | k=0: 11.8% | k=1: 16.4% | k=2: 14.9% | k=3: 9.6%
+ 24.2 min  iteration 1775  env steps 14095266  training score  0.607  evaluation score  0.625  success 0.970
+PPO ratios outside clip interval since last report | k=0: 11.5% | k=1: 16.7% | k=2: 15.3% | k=3: 9.7%
+ 24.5 min  iteration 1800  env steps 14293646  training score  0.606  evaluation score  0.610  success 0.950
+PPO ratios outside clip interval since last report | k=0: 12.4% | k=1: 18.0% | k=2: 16.6% | k=3: 10.5%
+ 24.9 min  iteration 1825  env steps 14491974  training score  0.606  evaluation score  0.620  success 0.965
+PPO ratios outside clip interval since last report | k=0: 11.4% | k=1: 17.1% | k=2: 16.1% | k=3: 10.2%
+ 25.2 min  iteration 1850  env steps 14690517  training score  0.610  evaluation score  0.614  success 0.955
+PPO ratios outside clip interval since last report | k=0: 11.3% | k=1: 16.2% | k=2: 15.0% | k=3: 9.7%
+ 25.5 min  iteration 1875  env steps 14888814  training score  0.606  evaluation score  0.612  success 0.950
+PPO ratios outside clip interval since last report | k=0: 11.7% | k=1: 17.0% | k=2: 15.4% | k=3: 9.8%
+ 25.9 min  iteration 1900  env steps 15087284  training score  0.608  evaluation score  0.620  success 0.960
+PPO ratios outside clip interval since last report | k=0: 10.7% | k=1: 15.5% | k=2: 15.0% | k=3: 10.0%
+ 26.2 min  iteration 1925  env steps 15285707  training score  0.609  evaluation score  0.610  success 0.945
+PPO ratios outside clip interval since last report | k=0: 11.7% | k=1: 16.2% | k=2: 14.9% | k=3: 9.9%
+ 26.5 min  iteration 1950  env steps 15484077  training score  0.608  evaluation score  0.619  success 0.955
+PPO ratios outside clip interval since last report | k=0: 11.4% | k=1: 15.9% | k=2: 15.0% | k=3: 9.9%
+ 26.9 min  iteration 1975  env steps 15682443  training score  0.605  evaluation score  0.622  success 0.965
+PPO ratios outside clip interval since last report | k=0: 11.4% | k=1: 16.0% | k=2: 14.6% | k=3: 9.8%
+ 27.2 min  iteration 2000  env steps 15880957  training score  0.612  evaluation score  0.615  success 0.955
+PPO ratios outside clip interval since last report | k=0: 11.5% | k=1: 16.1% | k=2: 15.3% | k=3: 9.7%
+ 27.5 min  iteration 2025  env steps 16079384  training score  0.612  evaluation score  0.615  success 0.950
+PPO ratios outside clip interval since last report | k=0: 11.6% | k=1: 15.6% | k=2: 14.7% | k=3: 9.5%
+ 27.9 min  iteration 2050  env steps 16277821  training score  0.609  evaluation score  0.598  success 0.925
+PPO ratios outside clip interval since last report | k=0: 11.8% | k=1: 16.0% | k=2: 15.0% | k=3: 9.9%
+ 28.2 min  iteration 2075  env steps 16476298  training score  0.608  evaluation score  0.607  success 0.940
+PPO ratios outside clip interval since last report | k=0: 11.5% | k=1: 15.5% | k=2: 15.0% | k=3: 9.8%
+ 28.5 min  iteration 2100  env steps 16674577  training score  0.608  evaluation score  0.614  success 0.950
+PPO ratios outside clip interval since last report | k=0: 11.0% | k=1: 15.3% | k=2: 14.5% | k=3: 9.6%
+ 28.9 min  iteration 2125  env steps 16873003  training score  0.610  evaluation score  0.624  success 0.965
+PPO ratios outside clip interval since last report | k=0: 11.6% | k=1: 15.7% | k=2: 15.1% | k=3: 10.2%
+ 29.2 min  iteration 2150  env steps 17071565  training score  0.608  evaluation score  0.595  success 0.920
+PPO ratios outside clip interval since last report | k=0: 12.2% | k=1: 16.3% | k=2: 15.5% | k=3: 10.4%
+ 29.5 min  iteration 2175  env steps 17269990  training score  0.608  evaluation score  0.606  success 0.935
+PPO ratios outside clip interval since last report | k=0: 12.0% | k=1: 15.9% | k=2: 14.8% | k=3: 10.0%
+ 29.9 min  iteration 2200  env steps 17468479  training score  0.602  evaluation score  0.607  success 0.935
+PPO ratios outside clip interval since last report | k=0: 11.2% | k=1: 14.8% | k=2: 13.7% | k=3: 8.9%
+ 30.2 min  iteration 2225  env steps 17666965  training score  0.609  evaluation score  0.616  success 0.950
+PPO ratios outside clip interval since last report | k=0: 12.3% | k=1: 15.7% | k=2: 14.2% | k=3: 9.3%
+ 30.5 min  iteration 2250  env steps 17865463  training score  0.606  evaluation score  0.603  success 0.935
+PPO ratios outside clip interval since last report | k=0: 12.1% | k=1: 15.3% | k=2: 13.9% | k=3: 9.3%
+ 30.9 min  iteration 2275  env steps 18063946  training score  0.610  evaluation score  0.616  success 0.960
+PPO ratios outside clip interval since last report | k=0: 11.6% | k=1: 14.6% | k=2: 14.0% | k=3: 9.3%
+ 31.2 min  iteration 2300  env steps 18262305  training score  0.611  evaluation score  0.612  success 0.950
+PPO ratios outside clip interval since last report | k=0: 12.1% | k=1: 15.3% | k=2: 14.2% | k=3: 9.5%
+ 31.5 min  iteration 2325  env steps 18460776  training score  0.612  evaluation score  0.619  success 0.965
+PPO ratios outside clip interval since last report | k=0: 11.9% | k=1: 14.4% | k=2: 13.7% | k=3: 9.3%
+ 31.8 min  iteration 2350  env steps 18659310  training score  0.610  evaluation score  0.616  success 0.960
+PPO ratios outside clip interval since last report | k=0: 12.0% | k=1: 15.2% | k=2: 14.1% | k=3: 9.4%
+ 32.2 min  iteration 2375  env steps 18857795  training score  0.608  evaluation score  0.629  success 0.980
+PPO ratios outside clip interval since last report | k=0: 11.4% | k=1: 15.2% | k=2: 14.5% | k=3: 9.6%
+ 32.5 min  iteration 2400  env steps 19056118  training score  0.609  evaluation score  0.591  success 0.915
+PPO ratios outside clip interval since last report | k=0: 11.5% | k=1: 15.4% | k=2: 14.3% | k=3: 9.3%
+refinement lr=0.0001 monitor-best seed=21001 score=0.61918 failure=3.95% successful steps=44.80
+refinement lr=0.0001 monitor-best seed=21002 score=0.62443 failure=3.35% successful steps=44.56
+refinement lr=0.0001 monitor-best seed=21003 score=0.61961 failure=3.95% successful steps=44.71
+refinement lr=0.0001 monitor-best pooled score=0.62107 failure=3.75% successful steps=44.69
+refinement lr=0.0001 final seed=21001 score=0.61091 failure=5.65% successful steps=44.36
+refinement lr=0.0001 final seed=21002 score=0.61626 failure=4.80% successful steps=44.38
+refinement lr=0.0001 final seed=21003 score=0.61121 failure=5.30% successful steps=44.69
+refinement lr=0.0001 final pooled score=0.61279 failure=5.25% successful steps=44.47
+refinement lr=0.0001 monitor-best minus final score=+0.00828
+Lower minus higher learning rate: monitor-best=+0.00144 final=-0.00684
