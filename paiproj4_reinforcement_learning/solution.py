@@ -1,6 +1,11 @@
-"""Fine-tune the pretrained navigation policy with diffusion PPO."""
+"""Solution template of Task 4: fine-tuning a pretrained diffusion policy with DPPO.
+
+Sections for your implementation are marked with TODO. Please preserve the signature of fine_tune,
+since the checker calls it. Apart from that, you are free to change anything in this file, and you may
+replace DPPO by any other fine-tuning method, as long as fine_tune returns a policy that utils.save_policy
+can save (a Denoiser, or a FrozenEarly).
+"""
 import copy
-import argparse
 from pathlib import Path
 import tempfile
 import time
@@ -259,75 +264,20 @@ def train_stage(model, scenes, local_scenes, cfg, checkpoint=None):
     return model
 
 
-def validate_policy(model, scenes, label):
-    """Evaluate on common seeds independent of the checkpoint monitor."""
-    scores = []
-    successes = 0
-    successful_steps = 0.0
-    episodes = 2000
-    for seed in (21001, 21002, 21003):
-        stats = evaluate(model, scenes, n_episodes=episodes, seed=seed)
-        count = round(episodes * stats["success_rate"])
-        successes += count
-        if count:
-            successful_steps += count * stats["mean_steps_success"]
-        scores.append(stats["score"])
-        print(f"{label} seed={seed} score={scores[-1]:.5f} failure={1 - stats['success_rate']:.2%} "
-              f"successful steps={stats['mean_steps_success']:.2f}", flush=True)
-    mean_score = float(np.mean(scores))
-    duration = successful_steps / successes if successes else float("nan")
-    print(f"{label} pooled score={mean_score:.5f} failure={1 - successes / (episodes * len(scores)):.2%} "
-          f"successful steps={duration:.2f}", flush=True)
-    return mean_score
-
-
-def validate_checkpoints(final, checkpoint, scenes, label):
-    best = load_policy(str(checkpoint.path)) if checkpoint.path.exists() else final
-    best_score = validate_policy(best, scenes, f"{label} monitor-best")
-    final_score = validate_policy(final, scenes, f"{label} final")
-    print(f"{label} monitor-best minus final score={best_score - final_score:+.5f}", flush=True)
-    return best, best_score, final_score
-
-
 def fine_tune(model, scenes, local_scenes, cfg=Config):
     """Start from the supplied weights, then refine with denser training feedback."""
     checkpoint = BestCheckpoint()
     model = train_stage(model, scenes, local_scenes, cfg, checkpoint)
     model = train_stage(model, scenes, local_scenes, RefinementConfig, checkpoint)
-    best, _, _ = validate_checkpoints(model, checkpoint, local_scenes, "two-stage")
-    return best
-
-
-def compare_refinement_rates(model, scenes, local_scenes):
-    """Paired experiment with one shared stage-one initialization and equal refinement budgets."""
-    start = train_stage(model, scenes, local_scenes, Config)
-    results = []
-    for rate in (2e-4, 1e-4):
-        cfg = RefinementConfig()
-        cfg.actor_lr = rate
-        cfg.early_stop = False
-        checkpoint = BestCheckpoint()
-        label = f"refinement lr={rate:g}"
-        print(f"{label} seed={cfg.seed} iterations={cfg.iterations}", flush=True)
-        final = train_stage(copy.deepcopy(start), scenes, local_scenes, cfg, checkpoint)
-        _, best_score, final_score = validate_checkpoints(final, checkpoint, local_scenes, label)
-        results.append((best_score, final_score))
-    print(f"Lower minus higher learning rate: monitor-best={results[1][0] - results[0][0]:+.5f} "
-          f"final={results[1][1] - results[0][1]:+.5f}", flush=True)
+    if checkpoint.path.exists():
+        return load_policy(str(checkpoint.path))
+    return model
 
 
 # This block lets you run your training outside of Docker. The checker does not use it.
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--compare-refinement-rates", action="store_true",
-                        help="Run both refinement learning rates from the same stage-one weights.")
-    args = parser.parse_args()
     base = load_policy("base_policy.safetensors")
     train = load_scenes("scenes_train.npz")
     local = load_scenes("scenes_local.npz")
-    if args.compare_refinement_rates:
-        compare_refinement_rates(base, train, local)
-    else:
-        policy = fine_tune(base, train, local)
-        save_policy(policy, "finetuned_policy.safetensors")
-        print(evaluate(policy, local))
+    policy = fine_tune(base, train, local)
+    save_policy(policy, "finetuned_policy.safetensors")
